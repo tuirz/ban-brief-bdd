@@ -1,0 +1,107 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="OIp14Qogvi00GlXWKtf0">
+    <mxGraphModel dx="939" dy="743" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-1" value="MCD" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;fontSize=26;" vertex="1" parent="1">
+          <mxGeometry x="263" y="1129" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-2" value="MLD" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;fontSize=26;" vertex="1" parent="1">
+          <mxGeometry x="363" y="1129" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-3" value="MPD" style="text;html=1;whiteSpace=wrap;strokeColor=#B20000;fillColor=#e51400;align=center;verticalAlign=middle;rounded=0;fontSize=26;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="463" y="1129" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-35" value="COMMUNE" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" vertex="1" parent="1">
+          <mxGeometry x="16" y="702" width="246" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-36" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;color: rgb(126, 166, 224);&quot;&gt;code_insee (PK)&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;VARCHAR(5) NOT NULL&lt;/span&gt;&lt;/li&gt;&lt;li&gt;nom_commune&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;TEXT&lt;/span&gt;&lt;/li&gt;&lt;li&gt;code_insee_ancienne_commune&lt;/li&gt;&lt;li&gt;nom_ancienne_commune&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="3jAzpc2YNxElrqB6B6-S-35">
+          <mxGeometry x="8" y="5" width="245" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-37" value="CODE POSTAL" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" vertex="1" parent="1">
+          <mxGeometry x="547" y="672" width="256" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-38" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;color: rgb(126, 166, 224);&quot;&gt;code_postal (PK) &lt;/font&gt;&lt;font style=&quot;color: light-dark(rgb(255, 102, 102), rgb(234, 107, 102));&quot;&gt;VARCHAR(5) NOT NULL&lt;/font&gt;&lt;/li&gt;&lt;li&gt;libelle_acheminement &lt;font style=&quot;color: rgb(255, 102, 102);&quot;&gt;TEXT&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="3jAzpc2YNxElrqB6B6-S-37">
+          <mxGeometry x="3" y="27" width="240" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-39" value="VOIE" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" vertex="1" parent="1">
+          <mxGeometry x="308" y="639" width="211" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-40" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;color: rgb(126, 166, 224);&quot;&gt;id_voie (PK) &lt;/font&gt;&lt;font style=&quot;color: rgb(255, 102, 102);&quot;&gt;SERIAL NOT NULL&lt;/font&gt;&lt;/li&gt;&lt;li&gt;id_fantoir&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;VARCHAR(20)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;nom_voie&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;TEXT&lt;/span&gt;&lt;/li&gt;&lt;li&gt;nom_afnor&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="3jAzpc2YNxElrqB6B6-S-39">
+          <mxGeometry x="8" y="12" width="203" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-41" value="ADRESSE" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" vertex="1" parent="1">
+          <mxGeometry x="291.97" y="805" width="254" height="293" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-42" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;color: rgb(126, 166, 224);&quot;&gt;id_adresse (PK)&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;SERIAL&lt;/span&gt;&lt;/li&gt;&lt;li&gt;id_ban&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;VARCHAR(50)&lt;/span&gt;&amp;nbsp;&lt;/li&gt;&lt;li&gt;numero&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;INTEGER&lt;/span&gt;&lt;/li&gt;&lt;li&gt;rep&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;VARCHAR(10)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;x, y, lon, lat&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;NUMERIC&lt;/span&gt;&lt;/li&gt;&lt;li&gt;type_position&lt;/li&gt;&lt;li&gt;alias&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;TEXT&lt;/span&gt;&lt;/li&gt;&lt;li&gt;nom_ld&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;TEXT&lt;/span&gt;&lt;/li&gt;&lt;li&gt;source_position&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;VARCHAR(50)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;source_nom_voie&lt;/li&gt;&lt;li&gt;certification_commune&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;VARCHAR(10)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;cad_parcelles&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;TEXT&lt;/span&gt;&lt;/li&gt;&lt;li&gt;date_creation&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;TIMESTAMP&lt;/span&gt;&lt;/li&gt;&lt;li&gt;date_maj&amp;nbsp;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;TIMESTAMP&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="3jAzpc2YNxElrqB6B6-S-41">
+          <mxGeometry x="-3" y="10" width="250" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-60" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;color: rgb(126, 166, 224);&quot;&gt;code_insee (FK)&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;VARCHAR(5)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;color: rgb(126, 166, 224);&quot;&gt;code_postal (FK)&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;VARCHAR(5)&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;color: rgb(126, 166, 224);&quot;&gt;id_voie (FK)&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;color: rgb(255, 102, 102);&quot;&gt;INTEGER&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="3jAzpc2YNxElrqB6B6-S-41">
+          <mxGeometry x="-3" y="235" width="223" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-47" value="" style="endArrow=classic;html=1;rounded=0;align=left;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="146" y="812" as="sourcePoint" />
+            <mxPoint x="275" y="886" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-49" value="1, n" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;" connectable="0" vertex="1" parent="3jAzpc2YNxElrqB6B6-S-47">
+          <mxGeometry x="-1" relative="1" as="geometry">
+            <mxPoint x="-22" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-50" value="1, 1" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;" connectable="0" vertex="1" parent="3jAzpc2YNxElrqB6B6-S-47">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="-8" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-51" value="" style="endArrow=classic;html=1;rounded=0;align=left;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="654" y="792" as="sourcePoint" />
+            <mxPoint x="567" y="887" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-53" value="1, n" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;" connectable="0" vertex="1" parent="3jAzpc2YNxElrqB6B6-S-51">
+          <mxGeometry x="-1" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-54" value="1, 1" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;rotation=0;" connectable="0" vertex="1" parent="3jAzpc2YNxElrqB6B6-S-51">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="-20" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-55" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;align=left;" edge="1" parent="1" target="3jAzpc2YNxElrqB6B6-S-41">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="419" y="745" as="sourcePoint" />
+            <mxPoint x="496" y="862" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-57" value="1, n" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;" connectable="0" vertex="1" parent="3jAzpc2YNxElrqB6B6-S-55">
+          <mxGeometry x="-1" relative="1" as="geometry">
+            <mxPoint x="1" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3jAzpc2YNxElrqB6B6-S-58" value="1, 1" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;rotation=0;" connectable="0" vertex="1" parent="3jAzpc2YNxElrqB6B6-S-55">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-aVK3oCfCWxOWl-Wd5wd-6" value="- id_adresse : identifiant unique de l’adresse&#xa;- id_ban : identifiant officiel BAN&#xa;- numéro : numéro dans la voie&#xa;- répétition : bis / ter / A / B …&#xa;----------------------------------------------&#xa;- longitude : coordonnée GPS (WGS84)&#xa;- latitude : coordonnée GPS (WGS84)&#xa;- x, y : coordonnées projetées&#xa;----------------------------------------------&#xa;- type_position : type de position (entrée, bâtiment, parcelle…)&#xa;- alias : autre nom possible&#xa;- lieu-dit : nom du lieu-dit&#xa;- source_position : source de la géolocalisation&#xa;- source_nom_voie : source du nom de la voie&#xa;- certification_commune : validation mairie (oui / non)&#xa;- cad_parcelles : références cadastrales&#xa;----------------------------------------------&#xa;- date_creation : date d’ajout de l’adresse&#xa;- date_maj : date de dernière modification&#xa;----------------------------------------------&#xa;- code_insee : code INSEE de la commune&#xa;- nom_commune : nom officiel de la commune&#xa;----------------------------------------------&#xa;- code_postal : code postal (5 chiffres)&#xa;- libellé_acheminement : libellé postal officiel&#xa;----------------------------------------------&#xa;- id_voie : identifiant interne de la voie&#xa;- id_fantoir : identifiant FANTOIR&#xa;- nom_voie : nom officiel de la voie&#xa;- nom_afnor : nom normalisé AFNOR" style="text;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;fontStyle=0;labelBackgroundColor=none;fontSize=12;fontFamily=Courier New;align=left;" vertex="1" parent="1">
+          <mxGeometry x="28" y="78" width="336" height="507" as="geometry" />
+        </mxCell>
+        <mxCell id="-aVK3oCfCWxOWl-Wd5wd-7" value="&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;; text-align: left;&quot;&gt;DICTIONNAIRE DE DONNÉES&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=21;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="44.75" y="51" width="302.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="-aVK3oCfCWxOWl-Wd5wd-8" value="RG1 : Une adresse appartient à une seule commune.&#xa;RG2 : Une commune peut avoir plusieurs adresses.&#xa;&#xa;&#xa;RG3 : Une adresse possède un seul code postal.&#xa;RG4 : Un code postal peut correspondre à plusieurs adresses.&#xa;&#xa;&#xa;RG5 : Une voie peut contenir plusieurs adresses.&#xa;RG6 : Une adresse appartient à une seule voie.&#xa;&#xa;&#xa;RG7 : id_ban est unique dans toute la France.&#xa;&#xa;&#xa;RG8 : Les coordonnées GPS doivent être valides :&#xa;       latitude [-90 ; 90], longitude [-180 ; 180].&#xa;&#xa;&#xa;RG9 : Le code postal doit correspondre à la commune.&#xa;&#xa;&#xa;RG10 : Une adresse DOIT avoir :&#xa;       - une commune&#xa;       - une voie&#xa;       - un code postal&#xa;&#xa;&#xa;RG11 : date_creation est définie automatiquement.&#xa;RG12 : date_maj ≥ date_creation.&#xa;&#xa;&#xa;RG13 : nom_voie est obligatoire." style="text;whiteSpace=wrap;fontFamily=Comic Sans MS;labelBackgroundColor=none;fillColor=#fad9d5;strokeColor=#ae4132;" vertex="1" parent="1">
+          <mxGeometry x="464" y="78" width="339" height="507" as="geometry" />
+        </mxCell>
+        <mxCell id="-aVK3oCfCWxOWl-Wd5wd-9" value="&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;; text-align: left;&quot;&gt;RÈGLES DE GESTION&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=21;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="482.25" y="51" width="302.5" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="-aVK3oCfCWxOWl-Wd5wd-10" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Tahoma&quot; style=&quot;font-size: 30px; color: rgb(255, 51, 51);&quot;&gt;MERISE BRIEF-BDD&lt;/font&gt;&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=21;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="277.25" y="4" width="302.5" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
